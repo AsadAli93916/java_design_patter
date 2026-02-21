@@ -1,5 +1,7 @@
 package evaccination.model;
 
+import java.time.LocalDate;
+
 public class VaccinationRecord {
 
 
