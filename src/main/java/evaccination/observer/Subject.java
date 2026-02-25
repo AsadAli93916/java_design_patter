@@ -1,4 +1,10 @@
 package evaccination.observer;
 
-public class Subject {
+public interface Subject {
+
+    void addObserver(Observer observer);
+
+    void notifyObservers(String message);
+
+
 }
