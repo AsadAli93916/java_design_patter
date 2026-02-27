@@ -2,9 +2,11 @@ package evaccination.observer;
 
 public interface Subject {
 
-    void addObserver(Observer observer);
+    void addObserver
+            (Observer observer);
 
-    void notifyObservers(String message);
+    void notifyObservers
+            (String message);
 
 
 }
