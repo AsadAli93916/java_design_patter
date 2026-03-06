@@ -7,6 +7,7 @@ import evaccination.observer.ReminderService;
 import evaccination.view.ConsoleView;
 
 import java.time.LocalDate;
+import java.util.List;
 
 public class VaccinationController {
 
@@ -17,7 +18,10 @@ public class VaccinationController {
         this.view = view;
         this.reminderService = reminderService;
     }
-
+    // Get available vaccines from factory (used by UI)
+    public List<String> getAvailableVaccines() {
+        return VaccineFactory.getSupportedVaccines();
+    }
     public  void vaccinateChild(Child child,String vaccineType){
         var vaccine= VaccineFactory.createVaccine(vaccineType);
         var record=new VaccinationRecord(vaccine, LocalDate.now());

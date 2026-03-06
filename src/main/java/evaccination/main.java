@@ -1,3 +1,5 @@
+package evaccination;
+
 import evaccination.controller.VaccinationController;
 import evaccination.decorator.EmailNotification;
 import evaccination.decorator.SMSNotification;
@@ -25,6 +27,6 @@ public class main {
 
         Child child = new Child("Asad Ali", "2527326", 25);
 
-        vaccinationController.vaccinateChild(child,"Polio");
+        vaccinationController.vaccinateChild(child,"MMR");
     }
 }

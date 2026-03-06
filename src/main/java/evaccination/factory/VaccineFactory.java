@@ -2,6 +2,9 @@ package evaccination.factory;
 
 import evaccination.model.Vaccine;
 
+import java.util.Arrays;
+import java.util.List;
+
 public class VaccineFactory {
 
 
@@ -17,5 +20,8 @@ public class VaccineFactory {
                 throw new IllegalArgumentException("Unknown vaccine type");
         }
     }
-
+    // Provide supported vaccines
+    public static List<String> getSupportedVaccines() {
+        return Arrays.asList("Polio", "MMR", "Hepatitis");
+    }
 }
